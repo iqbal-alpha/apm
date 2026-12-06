@@ -53,3 +53,5 @@ npm run build
 ## License
 
 MIT
+
+<p align="right"><sub><sub><a href="https://alfa-studio.web.id">alfa-studio.web.id</a></sub></sub></p>

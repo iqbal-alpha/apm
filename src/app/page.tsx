@@ -202,6 +202,17 @@ export default function SentinelCommandCenterPage() {
           onClose={() => setSheetNodeId(null)}
         />
       </div>
+
+      <footer className="shrink-0 flex items-center justify-end border-t border-[var(--border-subtle)]/50 bg-[var(--bg-ground)] px-3 py-0.5">
+        <a
+          href="https://alfa-studio.web.id"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-mono text-[9.5px] text-[var(--text-muted)]/30 transition-colors hover:text-[var(--text-muted)]/70"
+        >
+          alfa-studio.web.id
+        </a>
+      </footer>
     </div>
   );
 }
